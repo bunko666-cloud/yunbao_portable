@@ -30,7 +30,9 @@ def ts_iso(sec: int) -> str:
 
 def py_trapezoid(y0: float, y1: float, d: float) -> float:
     if HAS_NUMPY:
-        return float(np.trapezoid([y0, y1], [0.0, d]))
+        fn = getattr(np, "trapezoid", None) or getattr(np, "trapz", None)
+        if fn is not None:
+            return float(fn([y0, y1], [0.0, d]))
     return 0.5 * (y0 + y1) * d
 
 
