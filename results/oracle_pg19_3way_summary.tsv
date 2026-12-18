@@ -1,0 +1,16 @@
+category	cases	py_vs_rust_pass	py_vs_portable_pass	rust_vs_portable_pass
+series_integral_range	10	10	10	10
+series_resample_asof	8	8	8	8
+series_trend_lttb_ohlc	8	8	8	8
+counter_float8	10	10	10	10
+icounter_exact	6	6	6	6
+counter_series_usage	1	1	1	1
+state_analytics	6	6	6	6
+quality_arg_explain	1	1	1	1
+time_bucket_dst	6	6	6	6
+edge_nulls	1	1	1	1
+edge_errors	10	10	10	10
+parallel_combine	1	1	1	1
+catalog_audit	1	1	1	1
+wire_compat_json	1	1	1	1
+TOTAL	70	70	70	70

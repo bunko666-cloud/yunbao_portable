@@ -1,0 +1,3 @@
+comment = 'yunbao_portable: pure SQL/PL/pgSQL portable edition of yunbao (time-series aggregates, counters, resampling, state duration, time_bucket)'
+default_version = '0.1.0'
+relocatable = false
